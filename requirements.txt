@@ -1,0 +1,9 @@
+Flask
+PyMySQL
+SQLAlchemy
+bcrypt
+pyjwt
+python-dotenv
+pyotp
+qrcode
+flask-cors
